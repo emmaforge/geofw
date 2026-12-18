@@ -1,4 +1,4 @@
-# APNIC delegated-apnic-latest CN IPv4/IPv6 snapshot 20261218
+# APNIC delegated-apnic-latest CN IPv4/IPv6 snapshot 20261219
 apnic|CN|ipv4|1.0.1.0|256|20110414|allocated
 apnic|CN|ipv4|1.0.2.0|512|20110414|allocated
 apnic|CN|ipv4|1.0.8.0|2048|20110412|allocated
@@ -8919,7 +8919,6 @@ apnic|CN|ipv6|2400:3140::|32|20161115|allocated
 apnic|CN|ipv6|2400:3160::|32|20211112|allocated
 apnic|CN|ipv6|2400:31c0::|32|20161115|allocated
 apnic|CN|ipv6|2400:3200::|32|20100312|allocated
-apnic|CN|ipv6|2400:3280::|32|20131012|allocated
 apnic|CN|ipv6|2400:32c0::|32|20161116|allocated
 apnic|CN|ipv6|2400:3340::|32|20161116|allocated
 apnic|CN|ipv6|2400:33c0::|32|20161116|allocated
@@ -9339,7 +9338,6 @@ apnic|CN|ipv6|2401:9e40::|32|20170811|allocated
 apnic|CN|ipv6|2401:9f80::|32|20140930|allocated
 apnic|CN|ipv6|2401:9fa0::|32|20240516|allocated
 apnic|CN|ipv6|2401:a140::|32|20170811|allocated
-apnic|CN|ipv6|2401:a180::|32|20141002|allocated
 apnic|CN|ipv6|2401:a2e0::|32|20240524|allocated
 apnic|CN|ipv6|2401:a340::|32|20170816|allocated
 apnic|CN|ipv6|2401:a3a0::|32|20240603|allocated
